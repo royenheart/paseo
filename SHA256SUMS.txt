@@ -1,0 +1,2 @@
+8b3116e6ad1f5a4002aaf32f23ac624373c51a2ed89ba9b8901c4bd932f24b86  paseo-windows-fullscreen-missing-controls.png
+9eaa65d21f78cee156648f9b4f2d55e4ad949eee406744d64ef906c67fa531d7  chrome-fullscreen-hover-exit-reference.png
